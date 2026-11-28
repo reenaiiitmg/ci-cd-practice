@@ -22,7 +22,5 @@ jobs:
       - name: Install dependencies
         run: npm ci
         
-      - name: Simulate CI failure
-        run: exit 1
       - name: Build application
         run: npm run build
