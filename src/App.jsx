@@ -9,6 +9,8 @@ function App() {
   return (
     <>
       <div>
+        <h1>CI/CD PR Practice</h1>
+        <p>Learning Pull Requests and CI checks</p>
         <a href="https://vite.dev" target="_blank">
           <img src={viteLogo} className="logo" alt="Vite logo" />
         </a>
@@ -30,6 +32,6 @@ function App() {
       </p>
     </>
   )
-}}
+}
 
 export default App
