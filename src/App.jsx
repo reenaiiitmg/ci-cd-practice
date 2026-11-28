@@ -10,7 +10,7 @@ function App() {
     <>
       <div>
         <h1>CI/CD PR Practice</h1>
-        <p>Learning Pull Requests and CI checks</p>
+        <p>Learning Pull Requests and CI checks reena deployed vercel</p>
         <a href="https://vite.dev" target="_blank">
           <img src={viteLogo} className="logo" alt="Vite logo" />
         </a>
